@@ -1,0 +1,5 @@
+1. hpp and cpp connectiveness
+    - pragma once, "this file should only be processed once per compilation, in case multiple filed pull in this header file"
+    - a header declarea, 
+2. objects 
+3. the game loop itself

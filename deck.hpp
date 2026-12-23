@@ -2,8 +2,9 @@
 
 #include "card.hpp"
 
-#include <cstddef>
-#include <optional>
+
+#include <cstddef> // to get size_t
+#include <optional> // if the input is optional, we can use std::optional
 #include <vector>
 
 class Deck {
@@ -17,5 +18,6 @@ public:
     void reset();
 
 private:
+    /* we want the deck to stay in control of it's own state */
     std::vector<Card> cards_;
 };

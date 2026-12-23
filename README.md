@@ -1,1 +1,1 @@
-no ai for when i'm bored
+Building a hero-based poker game from scratch. Part of Purdue Hackers commit overflow!

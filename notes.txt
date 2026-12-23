@@ -1,0 +1,2 @@
+- static const char* array for lookup tables is lighter than std::string — literals already live in read-only memory, no heap overhead.
+- char* points at a literal already in read-only memory — zero runtime cost. std::string is an object with a size, capacity, and possibly heap-allocated buffer, even when wrapping a short literal. For fixed lookup tables, char* wins.
